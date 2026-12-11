@@ -20,6 +20,20 @@ interface ProjectItem {
 
 const projects: ProjectItem[] = [
   {
+    id: 'mezmur-app',
+    title: 'Mezmur App (መዝሙር)',
+    category: 'mobile',
+    categoryLabel: 'Mobile & Web Music App',
+    description:
+      'A full-featured Ethiopian Christian Mezmur lyrics and audio streaming application featuring 240+ singers, 433 albums, and 3,750+ Amharic hymns. Built with a Deep Burgundy & Warm Cream UI, automatic Amharic message/theme detection (Love, Faith, Hope, Peace, Grace, Joy), synced lyrics reader, favorites, and custom playlists.',
+    tags: ['React Native', 'Expo Web', 'TypeScript', 'YouTube Audio', 'Amharic UI', 'Vercel'],
+    image: '/mezmur-app.png',
+    github: 'https://github.com/mercy306',
+    live: 'https://mezmur-app-tau.vercel.app',
+    embedUrl: 'https://mezmur-app-tau.vercel.app',
+    featured: true,
+  },
+  {
     id: 'sixty-six-bible',
     title: 'The Holy Bible (መጽሐፍ ቅዱስ)',
     category: 'web',
