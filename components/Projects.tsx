@@ -20,6 +20,20 @@ interface ProjectItem {
 
 const projects: ProjectItem[] = [
   {
+    id: 'opencode-agent',
+    title: 'OpenCode Agent',
+    category: 'ai',
+    categoryLabel: 'AI Coding Agent & Full-Stack App',
+    description:
+      'An AI-powered coding agent that discovers, analyzes, and learns from public GitHub repositories to help users build real software step by step. Features multi-provider LLM chat (Gemini, Groq, OpenRouter), Python AST & dependency inspection, structured plan approval, safe code generation, and automated pytest execution.',
+    tags: ['FastAPI', 'React', 'Vite', 'Python', 'Gemini API', 'Vercel'],
+    image: '/opencode-agent.jpg',
+    github: 'https://github.com/mercy306/OpenCode-Agent',
+    live: 'https://opencode-agent.vercel.app',
+    embedUrl: 'https://opencode-agent.vercel.app',
+    featured: true,
+  },
+  {
     id: 'mezmur-app',
     title: 'Mezmur App (መዝሙር)',
     category: 'mobile',
